@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/index.html</loc></url>
+  <url><loc>https://example.com/blog.html</loc></url>
+  <url><loc>https://example.com/blog-ahorrar-estudiante.html</loc></url>
+  <url><loc>https://example.com/blog-piso-y-gastos.html</loc></url>
+  <url><loc>https://example.com/blog-suscripciones-compartidas.html</loc></url>
+  <url><loc>https://example.com/guias.html</loc></url>
+  <url><loc>https://example.com/recursos.html</loc></url>
+  <url><loc>https://example.com/about.html</loc></url>
+</urlset>
